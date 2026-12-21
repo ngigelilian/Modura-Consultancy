@@ -11,7 +11,7 @@ export default function Logo() {
       />
       <span className="logo__text">
         <span className="logo__name">Modura</span>
-        <span className="logo__sub">Consultancy &amp; Advocacy</span>
+        <span className="logo__sub"><Associates>Associates</Associates> &amp; Consultants</span>
       </span>
     </Link>
   );
