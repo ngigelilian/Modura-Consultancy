@@ -181,18 +181,6 @@ export default function Contact() {
                 <dt>Telephone</dt>
                 <dd><ContactValue value={CONTACT.phone} placeholder={PLACEHOLDERS.phone} href={`tel:${CONTACT.phone}`} /></dd>
               </div>
-              <div>
-                <dt>Office</dt>
-                <dd><ContactValue value={CONTACT.address} placeholder={PLACEHOLDERS.address} /></dd>
-              </div>
-              <div>
-                <dt>LinkedIn</dt>
-                <dd><ContactValue value={CONTACT.linkedin} placeholder={PLACEHOLDERS.linkedin} href={CONTACT.linkedin} /></dd>
-              </div>
-              <div>
-                <dt>Social media</dt>
-                <dd><span className="placeholder">{PLACEHOLDERS.social}</span></dd>
-              </div>
             </dl>
           </aside>
         </div>

@@ -9,13 +9,6 @@ function Value({ value, placeholder, href }) {
 }
 
 export default function Footer() {
-  const socials = [
-    ['LinkedIn', CONTACT.linkedin],
-    ['X', CONTACT.x],
-    ['Facebook', CONTACT.facebook],
-    ['Instagram', CONTACT.instagram],
-  ].filter(([, url]) => url);
-
   return (
     <footer className="site-footer">
       <div className="container footer__grid">
@@ -47,19 +40,6 @@ export default function Footer() {
           <ul className="footer__list">
             <li><Value value={CONTACT.email} placeholder={PLACEHOLDERS.email} href={`mailto:${CONTACT.email}`} /></li>
             <li><Value value={CONTACT.phone} placeholder={PLACEHOLDERS.phone} href={`tel:${CONTACT.phone}`} /></li>
-            <li><Value value={CONTACT.address} placeholder={PLACEHOLDERS.address} /></li>
-            {socials.length > 0 ? (
-              <li>
-                {socials.map(([name, url], i) => (
-                  <span key={name}>
-                    {i > 0 && ' · '}
-                    <a href={url} target="_blank" rel="noreferrer">{name}</a>
-                  </span>
-                ))}
-              </li>
-            ) : (
-              <li><span className="footer__placeholder">{PLACEHOLDERS.linkedin}</span></li>
-            )}
           </ul>
         </div>
       </div>
