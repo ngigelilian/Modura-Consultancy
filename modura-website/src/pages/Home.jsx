@@ -31,7 +31,7 @@ export default function Home() {
             </div>
           </div>
           <div className="hero__image">
-            <img src="/images/hero-network.svg" alt="Abstract illustration of a connected supply network" width="800" height="900" />
+            <img src="/images/IMG2.jpg" alt="Abstract illustration of a connected supply network" width="800" height="900" />
           </div>
         </div>
       </section>
@@ -40,7 +40,7 @@ export default function Home() {
       <section className="section section--rule" aria-labelledby="who-heading">
         <div className="container split">
           <div className="split__image">
-            <img src="/images/structure.svg" alt="Abstract layered blocks suggesting structured processes" width="800" height="640" loading="lazy" />
+            <img src="/images/IMG1.jpg" alt="Abstract layered blocks suggesting structured processes" width="800" height="640" loading="lazy" />
           </div>
           <div>
             <span className="eyebrow">About Modura</span>
